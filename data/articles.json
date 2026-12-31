@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:46:16.109695+00:00",
+  "updated": "2026-12-31T19:15:49.234586+00:00",
   "articles": [
     {
       "title": "Rating Game Indonesia Ditunda, Komdigi Investigasi IGRS - CNBC Indonesia",
@@ -29,15 +29,6 @@
       "published": "Wed, 30 Dec 2026 23:35:00 GMT"
     },
     {
-      "title": "12 Game Browser Buatan Indonesia, Tanpa Download! - https://oppal.co.id/",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU91X2tWQkZsejYyUXdtNTAxX2NFdjZxSlhmX1U3SnJwMnV4NktDYUtIZkNVYm52WTdUb2h0QW9HVHpnUkx2ZWRoQzI0cFdIVmpGZ0FZcmIyM1dPU2tHb3R4YnB2T1FXSGV3YWdjSm8zQzJrMUVVTUhyQkZFdGYweXBtbUR0aHFIbzhqOG8xWHBjSW15VXc?oc=5\" target=\"_blank\">12 Game Browser Buatan Indonesia, Tanpa Download!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://oppal.co.id/</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU91X2tWQkZsejYyUXdtNTAxX2NFdjZxSlhmX1U3SnJwMnV4NktDYUtIZkNVYm52WTdUb2h0QW9HVHpnUkx2ZWRoQzI0cFdIVmpGZ0FZcmIyM1dPU2tHb3R4YnB2T1FXSGV3YWdjSm8zQzJrMUVVTUhyQkZFdGYweXBtbUR0aHFIbzhqOG8xWHBjSW15VXc?oc=5",
-      "source": "Google News - Game",
-      "game": "",
-      "published": "Thu, 31 Dec 2026 05:05:00 GMT"
-    },
-    {
       "title": "9 Game Buatan Indonesia yang Seru dan Wajib Dicoba - Peradaban.id",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nLVY0RWxhOFpNY2JkZE90QzJPbURTQ3dNS2Rwb2RCWkRHaGJNYWZWSUt6MW9pTFZQTS1rVkRyaHl3dFQwZWlmbGRjVVpKVUt1T0xRVnZvb1dsX3hzVUpnQ2pfZw?oc=5\" target=\"_blank\">9 Game Buatan Indonesia yang Seru dan Wajib Dicoba</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Peradaban.id</font>",
       "image": "",
@@ -45,6 +36,15 @@
       "source": "Google News - Game",
       "game": "",
       "published": "Mon, 28 Dec 2026 03:17:00 GMT"
+    },
+    {
+      "title": "12 Game Browser Buatan Indonesia, Tanpa Download! - https://oppal.co.id/",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU91X2tWQkZsejYyUXdtNTAxX2NFdjZxSlhmX1U3SnJwMnV4NktDYUtIZkNVYm52WTdUb2h0QW9HVHpnUkx2ZWRoQzI0cFdIVmpGZ0FZcmIyM1dPU2tHb3R4YnB2T1FXSGV3YWdjSm8zQzJrMUVVTUhyQkZFdGYweXBtbUR0aHFIbzhqOG8xWHBjSW15VXc?oc=5\" target=\"_blank\">12 Game Browser Buatan Indonesia, Tanpa Download!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://oppal.co.id/</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU91X2tWQkZsejYyUXdtNTAxX2NFdjZxSlhmX1U3SnJwMnV4NktDYUtIZkNVYm52WTdUb2h0QW9HVHpnUkx2ZWRoQzI0cFdIVmpGZ0FZcmIyM1dPU2tHb3R4YnB2T1FXSGV3YWdjSm8zQzJrMUVVTUhyQkZFdGYweXBtbUR0aHFIbzhqOG8xWHBjSW15VXc?oc=5",
+      "source": "Google News - Game",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 05:05:00 GMT"
     },
     {
       "title": "Polda Metro Jaya Matangkan Kesiapan Pengamanan Malam Tahun Baru 2027 melalui Tactical Real Game - Media Budaya Indonesia",
@@ -92,13 +92,103 @@
       "published": "Sat, 19 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Jadwal Lengkap M8 Mobile Legends 2027, Jam Main BTR dan NAVI - detikInet",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNclYxZFBIX0RzTi01TU5Iek5OaGUtbVJmd29DbzFOdE5MTHlkODNRcm1pYmxLTnFRUXZIR0FiZmtfbXlfQUUwTTQxTGZaQVNaQmtNLXIzTDBBMEJpQ3JvNFN6S21mckJ3UzR4M05LOEJNbXFRamtkbmFYM0gyTXBkb2lnSF9NMXdwb3ZOVjZBVUNGM1FfbDBNNm9VeDcxYUNN0gGmAUFVX3lxTFBaOFdjakVmRXRubU5jcktjbnNJQ0tuZzNXTHR5VEdYVnlSbjl4aHJDbHpjN2RZZ3JKd1BLQllQdFRpSURqMG8tXzl2SWlNQzlRSDBVcFlsMkhiTzUyM1RrTllpS2V1ZEJBa0hwQjVtMHV1VElPR3paaW04TGdwY2V1R2RtRXE4Q0xDY0hCRHc2M3ROdlh5QmpFVmJGLXduc2J6N1duWkE?oc=5\" target=\"_blank\">Jadwal Lengkap M8 Mobile Legends 2027, Jam Main BTR dan NAVI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">detikInet</font>",
+      "title": "Tahun emas esports Indonesia - ANTARA News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBOR0V3bS1wM1ktU05LYXJ6Z3l3OFhLc3lqajJMcjlKOHdSa19JcXBHc0J6TWl5YklzRVZHaEdyTWZySWc4V1hMdnNyc3NRVjJCSHRpam9DZGtkb2FFQzIwVjJ4YzltY3BybVAxMDA3NVRrT3JBX0ZWd0p30gF8QVVfeXFMTjhPTHYxQnJaV2FTXzc0MGEzVjhZeHpGMjdiaFI4bXg1TjNvajQ2dl9SdS1zYzBYbTM5WU5aOEtmRWk0RVE1ZGdva045Uzk4Wm4xU254UXRzeHFDdXowUktKR3JvQkd3REM0QjlCTGpOUnJhY1JyNV9KZ0JjQg?oc=5\" target=\"_blank\">Tahun emas esports Indonesia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ANTARA News</font>",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclYxZFBIX0RzTi01TU5Iek5OaGUtbVJmd29DbzFOdE5MTHlkODNRcm1pYmxLTnFRUXZIR0FiZmtfbXlfQUUwTTQxTGZaQVNaQmtNLXIzTDBBMEJpQ3JvNFN6S21mckJ3UzR4M05LOEJNbXFRamtkbmFYM0gyTXBkb2lnSF9NMXdwb3ZOVjZBVUNGM1FfbDBNNm9VeDcxYUNN0gGmAUFVX3lxTFBaOFdjakVmRXRubU5jcktjbnNJQ0tuZzNXTHR5VEdYVnlSbjl4aHJDbHpjN2RZZ3JKd1BLQllQdFRpSURqMG8tXzl2SWlNQzlRSDBVcFlsMkhiTzUyM1RrTllpS2V1ZEJBa0hwQjVtMHV1VElPR3paaW04TGdwY2V1R2RtRXE4Q0xDY0hCRHc2M3ROdlh5QmpFVmJGLXduc2J6N1duWkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOR0V3bS1wM1ktU05LYXJ6Z3l3OFhLc3lqajJMcjlKOHdSa19JcXBHc0J6TWl5YklzRVZHaEdyTWZySWc4V1hMdnNyc3NRVjJCSHRpam9DZGtkb2FFQzIwVjJ4YzltY3BybVAxMDA3NVRrT3JBX0ZWd0p30gF8QVVfeXFMTjhPTHYxQnJaV2FTXzc0MGEzVjhZeHpGMjdiaFI4bXg1TjNvajQ2dl9SdS1zYzBYbTM5WU5aOEtmRWk0RVE1ZGdva045Uzk4Wm4xU254UXRzeHFDdXowUktKR3JvQkd3REM0QjlCTGpOUnJhY1JyNV9KZ0JjQg?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Wed, 30 Dec 2026 08:12:52 GMT"
+    },
+    {
+      "title": "Bigetron dan NAVI Wakili Indonesia di M8 World Championship 2027 Istanbul - Jawa Pos",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDEtcDZfYzFmdUoyTmtIT1RZcEdzdDExSlNOLWZOYkl5RDZxY2tRamN1LXc1dnZaUTJKZnl0Y0d1Z3BxYTlVb1lGNnZlSUc3NE4ydHJaZ2wtVU5ZcTlITEE4TzllRmFlbmhWT3hhNHIxS0NsYmpOTnhlMy12ck5rbE0zZ2ZuYXF4cDliTUktVktVZUxMNVJsQU1VYWgwcjNKQ1ZNU0VXWHY3NkxYNG9iNUJXRVBzbmo0SnVyai02c9IBxAFBVV95cUxOWEMzOEtzYU1UaXBUWWxFaVZSOVpPTm02WmV5d2xmS21jUTF0WXRxa1NmZWdVZjljRDcxZ3BpLXEybkZzbFo5TWNSWTM2d25udmx2aktwWFBFSnQzRjVtQkpCQVZtb3ZTaTVTV1c5Tl9aYTZPNVJzdUp6eHRwdnh3cmloQUpDamdVMEUwN3JXLURNeE1qb2drRHpENXE0NUtRaGdfRzVQT1ZQNzUtbnMzS2NiTUVuTENNRmszelQ3YXE0MXNH?oc=5\" target=\"_blank\">Bigetron dan NAVI Wakili Indonesia di M8 World Championship 2027 Istanbul</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jawa Pos</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDEtcDZfYzFmdUoyTmtIT1RZcEdzdDExSlNOLWZOYkl5RDZxY2tRamN1LXc1dnZaUTJKZnl0Y0d1Z3BxYTlVb1lGNnZlSUc3NE4ydHJaZ2wtVU5ZcTlITEE4TzllRmFlbmhWT3hhNHIxS0NsYmpOTnhlMy12ck5rbE0zZ2ZuYXF4cDliTUktVktVZUxMNVJsQU1VYWgwcjNKQ1ZNU0VXWHY3NkxYNG9iNUJXRVBzbmo0SnVyai02c9IBxAFBVV95cUxOWEMzOEtzYU1UaXBUWWxFaVZSOVpPTm02WmV5d2xmS21jUTF0WXRxa1NmZWdVZjljRDcxZ3BpLXEybkZzbFo5TWNSWTM2d25udmx2aktwWFBFSnQzRjVtQkpCQVZtb3ZTaTVTV1c5Tl9aYTZPNVJzdUp6eHRwdnh3cmloQUpDamdVMEUwN3JXLURNeE1qb2drRHpENXE0NUtRaGdfRzVQT1ZQNzUtbnMzS2NiTUVuTENNRmszelQ3YXE0MXNH?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 06:18:05 GMT"
+    },
+    {
+      "title": "Indonesia Juara Umum WEC 2026,Menpora Erick: Esports Jadi Olahrag - Kementerian Pemuda dan Olahraga",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2JQSDVtWkVrTk1HOVZlcXdQcUlvZUFlSjV6TkI0U1R6U2g2NHRibm51VDB1RVhtSFZ2YURRdGJyRGZnMnhQQ0t5YkttYlhTVVlqVHJjRVdZZjlGV1RkWkhYa0ZMdl9XQ3R2Smhzdkp3NlBUZEthNWtGVnJPVFM0LUN0QXRPWFNmR2FhZmtpdXluTXVCQ2h1cktnWlo1dy1BNDUyNkF3?oc=5\" target=\"_blank\">Indonesia Juara Umum WEC 2026,Menpora Erick: Esports Jadi Olahrag</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kementerian Pemuda dan Olahraga</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2JQSDVtWkVrTk1HOVZlcXdQcUlvZUFlSjV6TkI0U1R6U2g2NHRibm51VDB1RVhtSFZ2YURRdGJyRGZnMnhQQ0t5YkttYlhTVVlqVHJjRVdZZjlGV1RkWkhYa0ZMdl9XQ3R2Smhzdkp3NlBUZEthNWtGVnJPVFM0LUN0QXRPWFNmR2FhZmtpdXluTXVCQ2h1cktnWlo1dy1BNDUyNkF3?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Sun, 20 Dec 2026 17:35:31 GMT"
+    },
+    {
+      "title": "Sport Science dan AI Jadi Senjata Timnas Esports Indonesia Rebut Juara Dunia 2026 - MIN.CO.ID",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTgwdmU5dWhDS2FZUWhPQ0hTYS1DVkNvMjFSdmZWR1RKSTRjX1pqTHl4aC1meFF2d0M5UUdSRjdGRnRtYkRKemxpQkVmZkZBZDdwbTh3akU2LUE5QUlyX09WbGN5MWpnOVhJeDYxbE8wYlczZ0pHV2VmRmZhaWg4ODdVMnNCVzBHWTJocFhfRURRNklGZGpwREFxV0FPQ2Nybk5DQWZtcUhzdGc0WEN6RA?oc=5\" target=\"_blank\">Sport Science dan AI Jadi Senjata Timnas Esports Indonesia Rebut Juara Dunia 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MIN.CO.ID</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTgwdmU5dWhDS2FZUWhPQ0hTYS1DVkNvMjFSdmZWR1RKSTRjX1pqTHl4aC1meFF2d0M5UUdSRjdGRnRtYkRKemxpQkVmZkZBZDdwbTh3akU2LUE5QUlyX09WbGN5MWpnOVhJeDYxbE8wYlczZ0pHV2VmRmZhaWg4ODdVMnNCVzBHWTJocFhfRURRNklGZGpwREFxV0FPQ2Nybk5DQWZtcUhzdGc0WEN6RA?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Tue, 29 Dec 2026 12:10:37 GMT"
+    },
+    {
+      "title": "Menilik Peran Dosen Unesa di Balik Perjalanan Timnas Esports Indonesia Menjuarai WEC 2026 - unesa.ac.id",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzRNTUJBRlRlT2FIQVVzNW1RdHB2dURXTkRfZVpvSjIyMmx1bG1fQk9FLXVjVm9YZXQzU3pCdjAxeHphQXBjUU9QbnltM3FnS3NaVHNXYl8yU3lndGxzMnpSZHZpb0ExTXdkZmlwYkw3ZnNqTXY3MnBkTmlTS1YxWVFtcXlSOG9UTE03cVpkRFBNNVFHbzRVM08yR21Sc1lrQm1PeTE0Mm9wUHNsbDFn?oc=5\" target=\"_blank\">Menilik Peran Dosen Unesa di Balik Perjalanan Timnas Esports Indonesia Menjuarai WEC 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">unesa.ac.id</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzRNTUJBRlRlT2FIQVVzNW1RdHB2dURXTkRfZVpvSjIyMmx1bG1fQk9FLXVjVm9YZXQzU3pCdjAxeHphQXBjUU9QbnltM3FnS3NaVHNXYl8yU3lndGxzMnpSZHZpb0ExTXdkZmlwYkw3ZnNqTXY3MnBkTmlTS1YxWVFtcXlSOG9UTE03cVpkRFBNNVFHbzRVM08yR21Sc1lrQm1PeTE0Mm9wUHNsbDFn?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Wed, 23 Dec 2026 03:27:18 GMT"
+    },
+    {
+      "title": "Sport Science dan AI Jadi Strategi Timnas Esports Indonesia Raih Juara Umum WEC 2026 - Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUloVmVsYWhpNjE3QlpuUW5scXlSd2Y0dU5yTkg3R3pTZktpZ3VoOWF3RDdyakdvUFRiSHYtc0ZsYTI1LXlxNmpzcV9YS0RXV0tVZVVhWW5fUGVWTWF1Q3dKSWxOeUNFUXVHbFV0TGRGd3B0TF9sd3dLODRFdnAwMnUzYmJnOW1nelFlYlJKaFgzMVFValo2S2xaYkVCVmE0WVEtMDRpSHlQbHJHeXNhczRjU3MxSUV0QXY0TjdYcTk?oc=5\" target=\"_blank\">Sport Science dan AI Jadi Strategi Timnas Esports Indonesia Raih Juara Umum WEC 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dinas Komunikasi dan Informatika Provinsi Jawa Timur</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUloVmVsYWhpNjE3QlpuUW5scXlSd2Y0dU5yTkg3R3pTZktpZ3VoOWF3RDdyakdvUFRiSHYtc0ZsYTI1LXlxNmpzcV9YS0RXV0tVZVVhWW5fUGVWTWF1Q3dKSWxOeUNFUXVHbFV0TGRGd3B0TF9sd3dLODRFdnAwMnUzYmJnOW1nelFlYlJKaFgzMVFValo2S2xaYkVCVmE0WVEtMDRpSHlQbHJHeXNhczRjU3MxSUV0QXY0TjdYcTk?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Thu, 24 Dec 2026 10:49:24 GMT"
+    },
+    {
+      "title": "KIC2026: Inilah Lawan Empat Wakil Indonesia di Babak 16 Besar, Siap Perebutkan Total Hadiah US$1 Juta! - Esports ID",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPTWhCZWljazY4YmJEcndtWWZaVWl3TExFRGEtYl9QbnB3d05FV182WnhwWk1xb1RaQ24xVERWQ2doOHZSdkRxOHhjSy1ZRGpkLVlESmNLcXhfVUU1TGc3QWRxZmI3T3ZZTWZ6V3h2WnNDMmdzenQ4QTFjRWdVcm5qQzVZS1pobUJTSWZ2UklYTEYwai1tN3pKWGY1bTl3NnpEcDhTQ3BueWI4ZjdPNWxKQ2ctLXlhUlBaMFNwMjFxRGRFNnNDQTlmRGtWVEU?oc=5\" target=\"_blank\">KIC2026: Inilah Lawan Empat Wakil Indonesia di Babak 16 Besar, Siap Perebutkan Total Hadiah US$1 Juta!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Esports ID</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTWhCZWljazY4YmJEcndtWWZaVWl3TExFRGEtYl9QbnB3d05FV182WnhwWk1xb1RaQ24xVERWQ2doOHZSdkRxOHhjSy1ZRGpkLVlESmNLcXhfVUU1TGc3QWRxZmI3T3ZZTWZ6V3h2WnNDMmdzenQ4QTFjRWdVcm5qQzVZS1pobUJTSWZ2UklYTEYwai1tN3pKWGY1bTl3NnpEcDhTQ3BueWI4ZjdPNWxKQ2ctLXlhUlBaMFNwMjFxRGRFNnNDQTlmRGtWVEU?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 04:28:25 GMT"
+    },
+    {
+      "title": "Esports Indonesia (ESI) PALI Gelar ESI PALI Competition Season 3 \"End Your Battle\" 2026 dengan tema One Year, One Better, One Champion - Media Pagi",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQmRzX2tXVTNPNnhOS0pTOWlZTWpaV0tiVXJBRlYzQkVaTG5FZDYyMHB0WEdvSXdYU1B3amtNR0RWUFJvNzA5aU03bTNST0hpWkJEWnRMQWVhN2xlT2hWdUFwS1l5R2hFVjBXczZIRjZOcENFc0pMazQ4bnZyQ216UGc1THgwV3ptdVVjaG9XX3h1UjQ2cXZyTVljLUN5TzdUWnVkd3Q2THY2N0NhWl82RTNKbWUwa0NmeTlEaXNZMGRqcDhVakdPem82aVNfOTBGaXpqZlUyM1RzZHpjUWd4M192Mm96UjIy?oc=5\" target=\"_blank\">Esports Indonesia (ESI) PALI Gelar ESI PALI Competition Season 3 \"End Your Battle\" 2026 dengan tema One Year, One Better, One Champion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Media Pagi</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQmRzX2tXVTNPNnhOS0pTOWlZTWpaV0tiVXJBRlYzQkVaTG5FZDYyMHB0WEdvSXdYU1B3amtNR0RWUFJvNzA5aU03bTNST0hpWkJEWnRMQWVhN2xlT2hWdUFwS1l5R2hFVjBXczZIRjZOcENFc0pMazQ4bnZyQ216UGc1THgwV3ptdVVjaG9XX3h1UjQ2cXZyTVljLUN5TzdUWnVkd3Q2THY2N0NhWl82RTNKbWUwa0NmeTlEaXNZMGRqcDhVakdPem82aVNfOTBGaXpqZlUyM1RzZHpjUWd4M192Mm96UjIy?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Wed, 30 Dec 2026 11:28:27 GMT"
+    },
+    {
+      "title": "Indonesia Sukses Gelar IESF World Esports Championships 2026 dalam Waktu Dua Bulan, Mendapat Apresiasi Internasional - Tribratanews",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVU5FemFkWHQ1SERMMG4tamctR2U2aURLQjc4ZW1UZjFSZUdSZFVVQmpTa2FZZ0RSOGVfY1NUQ2tLOHRRaFVHRGh0M2EtanFrZThEeVdCY0xPMFdWRDhsUjVmNjlTTHptbExEMmd0dHl5R01qV1RaYW91YnlwbXJuV1l4RGxSLTdxdmtfRUF4Z2N6X1ZqRE1aOFhsd1BvNjJhaXZWX1N3dDdTY09mbjZIbTZ6bnd3M09iVDlYT1I4TjFObFNOVlRGVGY0YWVTZkRjWTdqWXNxOFhGQVVaRlVPOXItcVlRZFpDYnhHOA?oc=5\" target=\"_blank\">Indonesia Sukses Gelar IESF World Esports Championships 2026 dalam Waktu Dua Bulan, Mendapat Apresiasi Internasional</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tribratanews</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVU5FemFkWHQ1SERMMG4tamctR2U2aURLQjc4ZW1UZjFSZUdSZFVVQmpTa2FZZ0RSOGVfY1NUQ2tLOHRRaFVHRGh0M2EtanFrZThEeVdCY0xPMFdWRDhsUjVmNjlTTHptbExEMmd0dHl5R01qV1RaYW91YnlwbXJuV1l4RGxSLTdxdmtfRUF4Z2N6X1ZqRE1aOFhsd1BvNjJhaXZWX1N3dDdTY09mbjZIbTZ6bnd3M09iVDlYT1I4TjFObFNOVlRGVGY0YWVTZkRjWTdqWXNxOFhGQVVaRlVPOXItcVlRZFpDYnhHOA?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Timnas Esports Indonesia Juara Umum IESF WEC 2026, Sabet 3 Emas - detikInet",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzBZQ1E4OVl1SWdYV2tVamVXekVRblJRY2pOUEF2NmZqRGhCODZISVBUczVBMmFYX056bkpGak9mX3h0eFNSTFVJa2c4YU5RZ3RiOUFwa2hrWVdFdm85YUlsZ3FYMldKN1prX0FtS3RSSzhZWkZHS0o3UVFIMHk0S0IyZjRqT2F4aFMzNWdBNVFydDZPakNSNEV5MWVIU0xYQ3g3TNIBqgFBVV95cUxPTl9PNGF2LXlxTnhtenhQQW5zRzJqaG1DSzg5MHpWbm1MdDlza3VKOFVfcWxLU2JLS2VDRlRUUVNqVndNWS1LTDNNdUZRV3Vtb3pwM0pMMjFWRl9Rb1Y5RHZWdGpmWEN0Z2Y1ckExT2Y0bGZDLVRQNW5mZ3hSR1dkb2hnSkR1a3M2a3MxdmJuTDBSeWdBanJXdmROS3JGbmhfRjAxdVNmYndtUQ?oc=5\" target=\"_blank\">Timnas Esports Indonesia Juara Umum IESF WEC 2026, Sabet 3 Emas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">detikInet</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzBZQ1E4OVl1SWdYV2tVamVXekVRblJRY2pOUEF2NmZqRGhCODZISVBUczVBMmFYX056bkpGak9mX3h0eFNSTFVJa2c4YU5RZ3RiOUFwa2hrWVdFdm85YUlsZ3FYMldKN1prX0FtS3RSSzhZWkZHS0o3UVFIMHk0S0IyZjRqT2F4aFMzNWdBNVFydDZPakNSNEV5MWVIU0xYQ3g3TNIBqgFBVV95cUxPTl9PNGF2LXlxTnhtenhQQW5zRzJqaG1DSzg5MHpWbm1MdDlza3VKOFVfcWxLU2JLS2VDRlRUUVNqVndNWS1LTDNNdUZRV3Vtb3pwM0pMMjFWRl9Rb1Y5RHZWdGpmWEN0Z2Y1ckExT2Y0bGZDLVRQNW5mZ3hSR1dkb2hnSkR1a3M2a3MxdmJuTDBSeWdBanJXdmROS3JGbmhfRjAxdVNmYndtUQ?oc=5",
+      "source": "Google News - Esports",
+      "game": "",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Gacha Mobile Legends: Haramkan Sistemnya atau Atur Transparansinya? Halaman 1 - Kompasiana.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXlzOFhfWThGNGExQzFQQkRPcmJ6aGw0MXQ5dE94TmtYTElBUV9vQ1VRUG9LYkRrNEZUdWREd1NpaGRMY01xX1lLRDRLNVVvenNpSFgyNnRhUVlSMkxWSVFrLWZrVlhkLVYzaXlYUE1JX2d0SDlJclNqdk91S3ZqdVQ2YVVMZnljREp5MHZTVWxmbWVvM2F5bDRsLVU1ZEMzbFJSZ2JTdmx1dmVMVjVPWnBJMVlqakxGLXpRSkFBcnZwWUttS2x4SVJqcVpRME0?oc=5\" target=\"_blank\">Gacha Mobile Legends: Haramkan Sistemnya atau Atur Transparansinya? Halaman 1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kompasiana.com</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXlzOFhfWThGNGExQzFQQkRPcmJ6aGw0MXQ5dE94TmtYTElBUV9vQ1VRUG9LYkRrNEZUdWREd1NpaGRMY01xX1lLRDRLNVVvenNpSFgyNnRhUVlSMkxWSVFrLWZrVlhkLVYzaXlYUE1JX2d0SDlJclNqdk91S3ZqdVQ2YVVMZnljREp5MHZTVWxmbWVvM2F5bDRsLVU1ZEMzbFJSZ2JTdmx1dmVMVjVPWnBJMVlqakxGLXpRSkFBcnZwWUttS2x4SVJqcVpRME0?oc=5",
       "source": "Google News - Mobile Legends",
       "game": "",
-      "published": "Wed, 30 Dec 2026 04:15:23 GMT"
+      "published": "Thu, 31 Dec 2026 17:18:49 GMT"
     },
     {
       "title": "Polda Kepri Resmi Tutupnya Turnamen Mobile Legends Kapolda Kepri Cup Road To Esports Kapolri Cup Tahun 2026 - Tribratanews",
@@ -108,6 +198,15 @@
       "source": "Google News - Mobile Legends",
       "game": "",
       "published": "Mon, 28 Dec 2026 16:06:56 GMT"
+    },
+    {
+      "title": "Jadwal Lengkap M8 Mobile Legends 2027, Jam Main BTR dan NAVI - detikInet",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNclYxZFBIX0RzTi01TU5Iek5OaGUtbVJmd29DbzFOdE5MTHlkODNRcm1pYmxLTnFRUXZIR0FiZmtfbXlfQUUwTTQxTGZaQVNaQmtNLXIzTDBBMEJpQ3JvNFN6S21mckJ3UzR4M05LOEJNbXFRamtkbmFYM0gyTXBkb2lnSF9NMXdwb3ZOVjZBVUNGM1FfbDBNNm9VeDcxYUNN0gGmAUFVX3lxTFBaOFdjakVmRXRubU5jcktjbnNJQ0tuZzNXTHR5VEdYVnlSbjl4aHJDbHpjN2RZZ3JKd1BLQllQdFRpSURqMG8tXzl2SWlNQzlRSDBVcFlsMkhiTzUyM1RrTllpS2V1ZEJBa0hwQjVtMHV1VElPR3paaW04TGdwY2V1R2RtRXE4Q0xDY0hCRHc2M3ROdlh5QmpFVmJGLXduc2J6N1duWkE?oc=5\" target=\"_blank\">Jadwal Lengkap M8 Mobile Legends 2027, Jam Main BTR dan NAVI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">detikInet</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclYxZFBIX0RzTi01TU5Iek5OaGUtbVJmd29DbzFOdE5MTHlkODNRcm1pYmxLTnFRUXZIR0FiZmtfbXlfQUUwTTQxTGZaQVNaQmtNLXIzTDBBMEJpQ3JvNFN6S21mckJ3UzR4M05LOEJNbXFRamtkbmFYM0gyTXBkb2lnSF9NMXdwb3ZOVjZBVUNGM1FfbDBNNm9VeDcxYUNN0gGmAUFVX3lxTFBaOFdjakVmRXRubU5jcktjbnNJQ0tuZzNXTHR5VEdYVnlSbjl4aHJDbHpjN2RZZ3JKd1BLQllQdFRpSURqMG8tXzl2SWlNQzlRSDBVcFlsMkhiTzUyM1RrTllpS2V1ZEJBa0hwQjVtMHV1VElPR3paaW04TGdwY2V1R2RtRXE4Q0xDY0hCRHc2M3ROdlh5QmpFVmJGLXduc2J6N1duWkE?oc=5",
+      "source": "Google News - Mobile Legends",
+      "game": "",
+      "published": "Wed, 30 Dec 2026 04:15:23 GMT"
     },
     {
       "title": "TGM Kubar Gelar Turnamen Mobile Legends Season 3, Diikuti 168 Pemain - Haluan Indonesia",
@@ -126,6 +225,15 @@
       "source": "Google News - Mobile Legends",
       "game": "",
       "published": "Sat, 26 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Bagas DC: Konten Boleh Jalan, Kerja Nyata Jangan Ditinggal - TIMES Indonesia",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHJFTW8zbEthUHB1azNHNERlYjExS01UTHV2czFOQUtGZ0xQYUJ0b3d5cDQ3QnVfMTlSRUw4VHdWc0RVNlhBU01lcEhBTFhJMGpHNFhqRnhCVmgyNS1pUkFNN0xmdmg2Q3RBd2x3WDhRNEdDdkhwZkl3MUJEeFo5NGdoRXZEck5CZmpYYlBaeFRJNEUzcXp6cHFDc1FqbVU?oc=5\" target=\"_blank\">Bagas DC: Konten Boleh Jalan, Kerja Nyata Jangan Ditinggal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIMES Indonesia</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHJFTW8zbEthUHB1azNHNERlYjExS01UTHV2czFOQUtGZ0xQYUJ0b3d5cDQ3QnVfMTlSRUw4VHdWc0RVNlhBU01lcEhBTFhJMGpHNFhqRnhCVmgyNS1pUkFNN0xmdmg2Q3RBd2x3WDhRNEdDdkhwZkl3MUJEeFo5NGdoRXZEck5CZmpYYlBaeFRJNEUzcXp6cHFDc1FqbVU?oc=5",
+      "source": "Google News - Mobile Legends",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 10:57:00 GMT"
     },
     {
       "title": "Telkomsel & MOONTON Games Bagikan Skin Premium MLBB Lewat DG Gift - CNBC Indonesia",
@@ -164,24 +272,6 @@
       "published": "Sun, 27 Dec 2026 10:55:00 GMT"
     },
     {
-      "title": "Dini Rahmania Siap Antarkan Atlet Probolinggo ke Level Dunia - Fraksi Nasdem",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUVQY0VqdVh0MTRKVUR6eTFNQVgwT2o0c1RzMWVWaWplT01SY3JTbFRHN3ltcm9pNU9ScmtYU2lwdk9DT054VTJlVDU4cWhYRHRHQy13NEpBY0FJY010cFJwdzJMVGZnRnN1TGFGdXVaYXYyZUNIa3JZWnZkQWVGWXQtUVNsNUVSQ082Y0NxYTVrOE1W?oc=5\" target=\"_blank\">Dini Rahmania Siap Antarkan Atlet Probolinggo ke Level Dunia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fraksi Nasdem</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUVQY0VqdVh0MTRKVUR6eTFNQVgwT2o0c1RzMWVWaWplT01SY3JTbFRHN3ltcm9pNU9ScmtYU2lwdk9DT054VTJlVDU4cWhYRHRHQy13NEpBY0FJY010cFJwdzJMVGZnRnN1TGFGdXVaYXYyZUNIa3JZWnZkQWVGWXQtUVNsNUVSQ082Y0NxYTVrOE1W?oc=5",
-      "source": "Google News - Mobile Legends",
-      "game": "",
-      "published": "Mon, 28 Dec 2026 02:11:57 GMT"
-    },
-    {
-      "title": "Jadwal M8 Mobile Legends 3 Januari 2027 Dimulai - Peradaban.id",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9lejd4SzhFaTVCY0ZyUDNUWktEdjktZXNPQW1YNUVZMHVCQ2tWMUc5c2NJb0phWXFrX1pjODZkTGIyazJiSkpYOGk5Vzh2SFhaakZlZGQ0R295dURvd2hmT1JnbUtCUV9tbjNXLQ?oc=5\" target=\"_blank\">Jadwal M8 Mobile Legends 3 Januari 2027 Dimulai</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Peradaban.id</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lejd4SzhFaTVCY0ZyUDNUWktEdjktZXNPQW1YNUVZMHVCQ2tWMUc5c2NJb0phWXFrX1pjODZkTGIyazJiSkpYOGk5Vzh2SFhaakZlZGQ0R295dURvd2hmT1JnbUtCUV9tbjNXLQ?oc=5",
-      "source": "Google News - Mobile Legends",
-      "game": "",
-      "published": "Wed, 30 Dec 2026 04:20:03 GMT"
-    },
-    {
       "title": "Update Kode Redeem PUBG Mobile Akhir Tahun 2026 yang Masih Aktif - TradingView",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJV1ZvSTkweW1FSWRFTU42NDUtY0N6a0djSU95NjUwSnBQTG9VZl9mSGZta1R1dTJkNXBLeFA3ZWUzQlo0Y0tPc0gwem9VbFFIRUVFUjBuT2JZOGEwQmQ1RGpvdjF5UQ?oc=5\" target=\"_blank\">Update Kode Redeem PUBG Mobile Akhir Tahun 2026 yang Masih Aktif</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
       "image": "",
@@ -200,15 +290,6 @@
       "published": "Thu, 31 Dec 2026 03:05:51 GMT"
     },
     {
-      "title": "Pulang Dinas Jadi Streamer, Perawat Pria di Timika Bangun Clan PUBG Papua Hunters - Papuanewsonline.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3NfYmwwVTFyUk5mOXl3Umc4akxOSmhOVC1aWFk5QVhmemNCeXpab3pHQ3FzaHRaUUJNWm14emxyeXVnRkFuNmhCT0VLdXA2bUE4cm12OHh5aGxCaXZwS2lYVFY5SzJoLVJnZ0NpRmRZUXU4VnZEc2dfNzQtQURjMDloQ3dhYUcwNk4tUmZUbENfSW9MbU9QMndqalI3TmIwZ3VnTVYwV0dyRkJO?oc=5\" target=\"_blank\">Pulang Dinas Jadi Streamer, Perawat Pria di Timika Bangun Clan PUBG Papua Hunters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Papuanewsonline.com</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3NfYmwwVTFyUk5mOXl3Umc4akxOSmhOVC1aWFk5QVhmemNCeXpab3pHQ3FzaHRaUUJNWm14emxyeXVnRkFuNmhCT0VLdXA2bUE4cm12OHh5aGxCaXZwS2lYVFY5SzJoLVJnZ0NpRmRZUXU4VnZEc2dfNzQtQURjMDloQ3dhYUcwNk4tUmZUbENfSW9MbU9QMndqalI3TmIwZ3VnTVYwV0dyRkJO?oc=5",
-      "source": "Google News - PUBG Mobile",
-      "game": "",
-      "published": "Thu, 31 Dec 2026 05:08:51 GMT"
-    },
-    {
       "title": "PUBG Mobile Ungkap Rencana Besar untuk 2027 - detikInet",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjhKOF9FajYyT0dMZld6TGFWXzJzVlhRNWRJUjhXckREZmdtQTFjVUV4RVg2ZkJyeGo5WDJ1dXR1RXVRbFIxZkNjR1p4NWtKQkZiX0psODlkU2ExRUpyZDFuTjliM3h0UHJmRGp6NzRLa19OWkM3bGZnMDd3dXlvbWRYMG5zLVJJTzRVemFkTEvSAZYBQVVfeXFMT0ozLW9rUDBXREhrZkZuZ3hzYzJvVUZjWHlkbmdqQWdTQmtRaEtsZW5ZUnlJazNkRFZMYWhkX1lQSUJza1Z0cHRoRUlhWXN5ZEhiYlNlLTNoLWxDNU1RSVJReUljZF9XTFpSSlpSMDdTZjNTX1VNUW9MY0VKTTJIazV0R0dGQ3RxTlBjR05LM2lhbjlKZHpR?oc=5\" target=\"_blank\">PUBG Mobile Ungkap Rencana Besar untuk 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">detikInet</font>",
       "image": "",
@@ -216,6 +297,15 @@
       "source": "Google News - PUBG Mobile",
       "game": "",
       "published": "Sat, 26 Dec 2026 04:29:08 GMT"
+    },
+    {
+      "title": "Pulang Dinas Jadi Streamer, Perawat Pria di Timika Bangun Clan PUBG Papua Hunters - Papuanewsonline.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3NfYmwwVTFyUk5mOXl3Umc4akxOSmhOVC1aWFk5QVhmemNCeXpab3pHQ3FzaHRaUUJNWm14emxyeXVnRkFuNmhCT0VLdXA2bUE4cm12OHh5aGxCaXZwS2lYVFY5SzJoLVJnZ0NpRmRZUXU4VnZEc2dfNzQtQURjMDloQ3dhYUcwNk4tUmZUbENfSW9MbU9QMndqalI3TmIwZ3VnTVYwV0dyRkJO?oc=5\" target=\"_blank\">Pulang Dinas Jadi Streamer, Perawat Pria di Timika Bangun Clan PUBG Papua Hunters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Papuanewsonline.com</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3NfYmwwVTFyUk5mOXl3Umc4akxOSmhOVC1aWFk5QVhmemNCeXpab3pHQ3FzaHRaUUJNWm14emxyeXVnRkFuNmhCT0VLdXA2bUE4cm12OHh5aGxCaXZwS2lYVFY5SzJoLVJnZ0NpRmRZUXU4VnZEc2dfNzQtQURjMDloQ3dhYUcwNk4tUmZUbENfSW9MbU9QMndqalI3TmIwZ3VnTVYwV0dyRkJO?oc=5",
+      "source": "Google News - PUBG Mobile",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 05:08:51 GMT"
     },
     {
       "title": "PUBG Mobile Siapkan Fitur Baru dan Kolaborasi untuk 2027 - Peradaban.id",
@@ -272,6 +362,24 @@
       "published": "Sun, 20 Dec 2026 07:03:09 GMT"
     },
     {
+      "title": "Cara Dapat Evo Gun Bizon Gratis di Free Fire, Hadiah Tahun Baru 2027 dari Garena! - Dunia Games",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEMyZW93N0dWdXFIOUk0RUZONm5HQ0Rkb2xOa09ibGN6SWNNZ21HVTk0RHh5V0dCa18wN1FaMXhkdmFZM1lEN2NUdTE0dzRuaUlvd0lNVDFzZ1A1YXhod3o3TTZ5Y2t3S3VidXRXa3d6Q3o3c0pGdk15Zk5LblZ6OUM0U1ltYjNsZG9XOVVBWk5GaEhzUXFn0gGXAUFVX3lxTE9sQzJlb3c3R1Z1cUg5STRFRk42bkdDRGRvbE5rT2JsY3pJY01nbUdVOTREeHlXR0JrXzA3UVoxeGR2YVkzWUQ3Y1R1MTR3NG5pSW93SU1UMXNnUDVheGh3ejdNNnlja3dLdWJ1dFdrd3pDejdzSkZ2TXlmTktuVno5QzRTWW1iM2xkb1c5VUFaTkZoSHNRcWc?oc=5\" target=\"_blank\">Cara Dapat Evo Gun Bizon Gratis di Free Fire, Hadiah Tahun Baru 2027 dari Garena!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dunia Games</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEMyZW93N0dWdXFIOUk0RUZONm5HQ0Rkb2xOa09ibGN6SWNNZ21HVTk0RHh5V0dCa18wN1FaMXhkdmFZM1lEN2NUdTE0dzRuaUlvd0lNVDFzZ1A1YXhod3o3TTZ5Y2t3S3VidXRXa3d6Q3o3c0pGdk15Zk5LblZ6OUM0U1ltYjNsZG9XOVVBWk5GaEhzUXFn0gGXAUFVX3lxTE9sQzJlb3c3R1Z1cUg5STRFRk42bkdDRGRvbE5rT2JsY3pJY01nbUdVOTREeHlXR0JrXzA3UVoxeGR2YVkzWUQ3Y1R1MTR3NG5pSW93SU1UMXNnUDVheGh3ejdNNnlja3dLdWJ1dFdrd3pDejdzSkZ2TXlmTktuVno5QzRTWW1iM2xkb1c5VUFaTkZoSHNRcWc?oc=5",
+      "source": "Google News - Free Fire",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "Rangkaian Pesta Ulang Tahun ke-10 Free Fire Segera Dimulai di Tahun Baru 2027 - VOI.ID",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGJDMEU5MnBwUFFVVkxadk0zblJyMmVVNWFfcUtwRndZeFdpY1k5aVJja2VJRFZCUi0tRW5NSE5pVHloUUlpYXRvU20xWlF1eEludEhMSjBpb0Y3aEl0eFNwSEVndmlIclhtbHJrUUw0VUl5Q2VpZTk5Y05LYzF0YmZydWpYVjN5SWlvSGFvZktvRE83MmZTMVBBLWFqeDM0RVVkNC1IWjlEY1N2eUE?oc=5\" target=\"_blank\">Rangkaian Pesta Ulang Tahun ke-10 Free Fire Segera Dimulai di Tahun Baru 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VOI.ID</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGJDMEU5MnBwUFFVVkxadk0zblJyMmVVNWFfcUtwRndZeFdpY1k5aVJja2VJRFZCUi0tRW5NSE5pVHloUUlpYXRvU20xWlF1eEludEhMSjBpb0Y3aEl0eFNwSEVndmlIclhtbHJrUUw0VUl5Q2VpZTk5Y05LYzF0YmZydWpYVjN5SWlvSGFvZktvRE83MmZTMVBBLWFqeDM0RVVkNC1IWjlEY1N2eUE?oc=5",
+      "source": "Google News - Free Fire",
+      "game": "",
+      "published": "Thu, 31 Dec 2026 12:20:00 GMT"
+    },
+    {
       "title": "Free Fire Mau Ulang Tahun ke-10, Siap Menghadirkan Beragam Acara Seru - detikInet",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzNwQ0NDc1pKc19hRWpTUzVzdXlsWktCaFFRdklITWNaVk5MZ3J0QlVnUmYyeTR3OVBtRkRtdDVIc2V3MjZhTnlrYjRGSTdfTl9oS3dGVUJfRElBYUhsR0xUcEl5ckY5LVFMamU1TWtXa1ZxSTV5QWlZZ0xEcnhFSXJHWlV5eE1WUUVHZVc3NjNrRnBYaWNSZlRFWDh5WkFvSGZLM3RwM2ljU0ZNS2JTaXVn0gG3AUFVX3lxTE1kYmhLdFcwMm5ZVldVaEFKUndPRmNkaGtXS2V0aEZsUjhOd1VqdWtfWmk0elNJanBfa3FkTmdjWm5ZQWxYcjh5WUlBR1V3YmhwR2lVd3JqeF92ZDFQZDJseVNWbWlnUE1jMXM4bm5vdXZJVEJwXzBRaC1ZUmRoaXpqdldpNzEtZDdUTnBady1CbzctTDZuYlU5TmVWZVpKVTVkb08wX0JyaVdwLVBLc09LQVJaYU9vaw?oc=5\" target=\"_blank\">Free Fire Mau Ulang Tahun ke-10, Siap Menghadirkan Beragam Acara Seru</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">detikInet</font>",
       "image": "",
@@ -281,67 +389,22 @@
       "published": "Wed, 30 Dec 2026 09:18:32 GMT"
     },
     {
-      "title": "Kode Redeem Free Fire Spesial Akhir Tahun 31 Desember 2026, Ada Skin Senjata hingga Emote Gratis - Tribunpalu.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSG5IOFZBYVNQQUVqZkpmWEdoV25rbnlMTEtVWTVMMWs2VzBqUS1lUGJUZ2YxY05NRGJwbGRRNmllUEhIQ1NzSFVCSkMtaDVyaTNadXVYb0xYZ3l3MndEYkJxc1g5R3F5c19qd0hwSlBFWXJrVU13WFZucG1XUzA0V1c4LWNCbXNiSWdCUW1zbTFtc0RBbFVpWGVrdXNhSWh5X0RnbHktNmdOa3MybTZFVm9McjZBbHFNNE1YU2xCWG92QU91ZldSQWlxLVluRThKNXVF?oc=5\" target=\"_blank\">Kode Redeem Free Fire Spesial Akhir Tahun 31 Desember 2026, Ada Skin Senjata hingga Emote Gratis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tribunpalu.com</font>",
+      "title": "Free Fire Rayakan Ulang Tahun ke-10, Bagikan Evo Gun Gratis hingga Rilis Anime Daybreak - Tek.ID",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNalhSWW91RXk2dDJnODI4c2RyejZ2Y25FdU53U1FBRjR4TnZnd2VkeGtFd1ZGS1VsbEQ2ZVp1Mk0yX1llcXY0eFhVYXBaQS0yUHhQaGJrcWRmM3hnTTJkakFXcUsxSU9qcTcyanp6VUp6ZG4xTjRfcXRLLTFRbWxOVzN6cGZpS1BrUU5QaEl2S0RGT0Z0Y0pXckRvbw?oc=5\" target=\"_blank\">Free Fire Rayakan Ulang Tahun ke-10, Bagikan Evo Gun Gratis hingga Rilis Anime Daybreak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tek.ID</font>",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSG5IOFZBYVNQQUVqZkpmWEdoV25rbnlMTEtVWTVMMWs2VzBqUS1lUGJUZ2YxY05NRGJwbGRRNmllUEhIQ1NzSFVCSkMtaDVyaTNadXVYb0xYZ3l3MndEYkJxc1g5R3F5c19qd0hwSlBFWXJrVU13WFZucG1XUzA0V1c4LWNCbXNiSWdCUW1zbTFtc0RBbFVpWGVrdXNhSWh5X0RnbHktNmdOa3MybTZFVm9McjZBbHFNNE1YU2xCWG92QU91ZldSQWlxLVluRThKNXVF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNalhSWW91RXk2dDJnODI4c2RyejZ2Y25FdU53U1FBRjR4TnZnd2VkeGtFd1ZGS1VsbEQ2ZVp1Mk0yX1llcXY0eFhVYXBaQS0yUHhQaGJrcWRmM3hnTTJkakFXcUsxSU9qcTcyanp6VUp6ZG4xTjRfcXRLLTFRbWxOVzN6cGZpS1BrUU5QaEl2S0RGT0Z0Y0pXckRvbw?oc=5",
       "source": "Google News - Free Fire",
       "game": "",
-      "published": "Thu, 31 Dec 2026 01:08:15 GMT"
+      "published": "Mon, 28 Dec 2026 07:00:00 GMT"
     },
     {
-      "title": "Free Fire Anniversary 2027 Dimulai! Evo Bizon Gratis, Booyah Pass dan Debut Anime Daybreak - Ligagame Esports",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzBfeG41UDdyUmZqMUJSRUROdWU1Z2w1SlZVN0tYaFNxNkZtRVVqaXFlQkpaSkQwN0wwOUN3MFRRT2ZzeWVsSnRSMUdFMHk5SjJTcGVpclMxTHYxSWczemk4Tmh4ME1SaW1ZeDBabmtsVTVtQW9TVGpQRUpJMHdHdEpIZ1RadFlYSE15SGR0cE1KdUZKeXpfcXNCaWVRNFNwUm1qTjRpbi1ncnUwTjBnVlVpU1N1R0VTQVBvWXRpTdIBxAFBVV95cUxQOW9UMHJkRlEzT3pJbV9FUW9mTlF1SFpiZWRZd2hwQ1d0R1FwWHhNNjMzQVFERVRqaVBDWGthcEJSYzhpMC1YR21Dc256YzVNMXdnT1JtRFNIN1h5ZUNYUTF0RzNHZTh6clJyVFNUbDd1NWh1WUFSNHc2WGN1b0NSN0hDc0c5VDF4SlNBZmJrakc0dThJTUlUd2JYZERscjNIcmlNOFRZWk40bGVpbVA2eXVKcjBoQ04wVjJwQU1oa1lybDIz?oc=5\" target=\"_blank\">Free Fire Anniversary 2027 Dimulai! Evo Bizon Gratis, Booyah Pass dan Debut Anime Daybreak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ligagame Esports</font>",
+      "title": "Turnamen Free Fire, Buka Peluang Pelajar jadi Pemain hingga Produsen Game Online - Pemerintah Kabupaten Batang",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRXRxbmt5cU5Sdkx0VHRoQmpCOUpqQUN6a3dIX1dDRnB4clAtYXp2ZWN3MXU3UWdiaUFoSkNsTnFOYUJQWURjdmhJLUVxTEszNkRNbVd5Um4tZWZKWGNVbUVyTlhlTTFGWV9zZkUxUU4xQkx3M0laMnc0NjY5OFVEWUZrN3JZRnlCUGtxanFoeUhoN2EtWGNUdFIyVjhfTHBiSVZtR3hXLVBBeFd4bmlZNy01MG84UUh1RkxuQjBUVVU?oc=5\" target=\"_blank\">Turnamen Free Fire, Buka Peluang Pelajar jadi Pemain hingga Produsen Game Online</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pemerintah Kabupaten Batang</font>",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzBfeG41UDdyUmZqMUJSRUROdWU1Z2w1SlZVN0tYaFNxNkZtRVVqaXFlQkpaSkQwN0wwOUN3MFRRT2ZzeWVsSnRSMUdFMHk5SjJTcGVpclMxTHYxSWczemk4Tmh4ME1SaW1ZeDBabmtsVTVtQW9TVGpQRUpJMHdHdEpIZ1RadFlYSE15SGR0cE1KdUZKeXpfcXNCaWVRNFNwUm1qTjRpbi1ncnUwTjBnVlVpU1N1R0VTQVBvWXRpTdIBxAFBVV95cUxQOW9UMHJkRlEzT3pJbV9FUW9mTlF1SFpiZWRZd2hwQ1d0R1FwWHhNNjMzQVFERVRqaVBDWGthcEJSYzhpMC1YR21Dc256YzVNMXdnT1JtRFNIN1h5ZUNYUTF0RzNHZTh6clJyVFNUbDd1NWh1WUFSNHc2WGN1b0NSN0hDc0c5VDF4SlNBZmJrakc0dThJTUlUd2JYZERscjNIcmlNOFRZWk40bGVpbVA2eXVKcjBoQ04wVjJwQU1oa1lybDIz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRXRxbmt5cU5Sdkx0VHRoQmpCOUpqQUN6a3dIX1dDRnB4clAtYXp2ZWN3MXU3UWdiaUFoSkNsTnFOYUJQWURjdmhJLUVxTEszNkRNbVd5Um4tZWZKWGNVbUVyTlhlTTFGWV9zZkUxUU4xQkx3M0laMnc0NjY5OFVEWUZrN3JZRnlCUGtxanFoeUhoN2EtWGNUdFIyVjhfTHBiSVZtR3hXLVBBeFd4bmlZNy01MG84UUh1RkxuQjBUVVU?oc=5",
       "source": "Google News - Free Fire",
       "game": "",
-      "published": "Mon, 28 Dec 2026 11:14:20 GMT"
-    },
-    {
-      "title": "Legendary Bundle Winterlands FF 2026, Review Dawn Creator dan Dawn Destroyer - Dunia Games",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1Zyd1hVOTRfamwyQVphUFFobjlNTkkxdG5JR182WWVEdFlubTg4WnAwRlJQbFNKaHI1T0RpRW1RQzhQbkxFSU5IdzlLM21NTTdnR1Q5aXVjdTJUa2JXX21MeGJTTWxxY25kb1QtSF90ZEFISzBJRlk5U1owT3gyMEdNRmXSAYoBQVVfeXFMUG92Z2ZKdnN4TTh6d3dBVW1aME0xNXdibDJyNHBpTVhfS0JsdkJYT2hQNTl3bGYwdEVfOEc4b1FNR25WODVsTmxlaUJyQ2lYT0FyUURZc1hZTVR6eV9wLWUtc09CNWlsN3luTkFGTHQ4Umxvd3d5XzFxUGdsYk9OZlNBT011ak0wYlBR?oc=5\" target=\"_blank\">Legendary Bundle Winterlands FF 2026, Review Dawn Creator dan Dawn Destroyer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dunia Games</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1Zyd1hVOTRfamwyQVphUFFobjlNTkkxdG5JR182WWVEdFlubTg4WnAwRlJQbFNKaHI1T0RpRW1RQzhQbkxFSU5IdzlLM21NTTdnR1Q5aXVjdTJUa2JXX21MeGJTTWxxY25kb1QtSF90ZEFISzBJRlk5U1owT3gyMEdNRmXSAYoBQVVfeXFMUG92Z2ZKdnN4TTh6d3dBVW1aME0xNXdibDJyNHBpTVhfS0JsdkJYT2hQNTl3bGYwdEVfOEc4b1FNR25WODVsTmxlaUJyQ2lYT0FyUURZc1hZTVR6eV9wLWUtc09CNWlsN3luTkFGTHQ4Umxvd3d5XzFxUGdsYk9OZlNBT011ak0wYlBR?oc=5",
-      "source": "Google News - Free Fire",
-      "game": "",
-      "published": "Mon, 28 Dec 2026 07:21:33 GMT"
-    },
-    {
-      "title": "Kode Redeem FF Free Fire 31 Desember 2026, Klaim Skin Gratis, Diamond dan Hadiah dari Garena! - Kabar Tegal",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY0N5TXN0ZU1tVXl6Q2k5NFBOMVBIQVVSV3ZXS1BDSWMycU1kajBOSU50b1I3Sm5pUndTTXpDWUEza1FHcDJfY2FTYjROLUJZT2d5OU1rN0kxZ0lhSzRadGJTUEdNVzFGc0pINlM3Ymw4UXRaZERYbXQ3VGV5QlUxSUN4QWpLdG5tbS1BS19CVnY4MVl0Z2szVGZZMDZEWDhkM040S2h3bTlBNmpHV2ZRUW5IR2kzaUdUMzZ2bE8zZC0yUHRWTWlScmNDSmQ1eHlvNFJQQzI4M1U5VjUzWkdpcDJmNzJFQmVU?oc=5\" target=\"_blank\">Kode Redeem FF Free Fire 31 Desember 2026, Klaim Skin Gratis, Diamond dan Hadiah dari Garena!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kabar Tegal</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY0N5TXN0ZU1tVXl6Q2k5NFBOMVBIQVVSV3ZXS1BDSWMycU1kajBOSU50b1I3Sm5pUndTTXpDWUEza1FHcDJfY2FTYjROLUJZT2d5OU1rN0kxZ0lhSzRadGJTUEdNVzFGc0pINlM3Ymw4UXRaZERYbXQ3VGV5QlUxSUN4QWpLdG5tbS1BS19CVnY4MVl0Z2szVGZZMDZEWDhkM040S2h3bTlBNmpHV2ZRUW5IR2kzaUdUMzZ2bE8zZC0yUHRWTWlScmNDSmQ1eHlvNFJQQzI4M1U5VjUzWkdpcDJmNzJFQmVU?oc=5",
-      "source": "Google News - Free Fire",
-      "game": "",
-      "published": "Thu, 31 Dec 2026 02:59:44 GMT"
-    },
-    {
-      "title": "Kode Redeem FF 31 Desember 2026, Klaim Skin Parasut dan Loot Crate Gratis - Medcom.id",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjlUVUZVaWcyTTNsanRmd1ZjOUtPRE1UMGRMYlMxNXNXaDVnZWcxcWFvUFk4eXdZRnoxeW9nYmJjRm1XaEJDN1hwYmRZTzk3TERIS2c0WnZDZnZMUTRGSVNzWnBiTlNoQXl1OWVwNDhzbEtkbGFUaWdXam9idmVhU2MzZjEtU2ZxN0FuZm5qcUZZd1R4TExEMkFTZ0xHd3pWbU9EUlVLbUpGcjg3cjY5b05WeGVKWGNGd3c?oc=5\" target=\"_blank\">Kode Redeem FF 31 Desember 2026, Klaim Skin Parasut dan Loot Crate Gratis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medcom.id</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjlUVUZVaWcyTTNsanRmd1ZjOUtPRE1UMGRMYlMxNXNXaDVnZWcxcWFvUFk4eXdZRnoxeW9nYmJjRm1XaEJDN1hwYmRZTzk3TERIS2c0WnZDZnZMUTRGSVNzWnBiTlNoQXl1OWVwNDhzbEtkbGFUaWdXam9idmVhU2MzZjEtU2ZxN0FuZm5qcUZZd1R4TExEMkFTZ0xHd3pWbU9EUlVLbUpGcjg3cjY5b05WeGVKWGNGd3c?oc=5",
-      "source": "Google News - Free Fire",
-      "game": "",
-      "published": "Thu, 31 Dec 2026 04:12:00 GMT"
-    },
-    {
-      "title": "15 Kode Redeem FF 31 Desember 2026, Ada Kode Terbaru? Cek Daftar dan Klaim Hadiah Gratis - Serambinews.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZEdiTXVPSUUwcjlNYnJFUDgtemVrbkl2S1hQYWpDQ05kQ25aZ0JIVE5WNnNTU011bXRvWFZzNTg4aHlXWUZLcXJsQTZ3anRTeEwtZHcteUpBRW1FUGJxckZsQWpEOXJiRFJkcnY4alZoVGF4MVVOQ1Q2aTN3RUNsODRmRlFFUHpSYVBEdUxuVWFKOEFvODZQNU84dmthWFl1eGFadWNzNWhRcnNTMllQRkl5NDB6c0huWlZmUzRSLU9SS1lsS0c0cTliTVc?oc=5\" target=\"_blank\">15 Kode Redeem FF 31 Desember 2026, Ada Kode Terbaru? Cek Daftar dan Klaim Hadiah Gratis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Serambinews.com</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZEdiTXVPSUUwcjlNYnJFUDgtemVrbkl2S1hQYWpDQ05kQ25aZ0JIVE5WNnNTU011bXRvWFZzNTg4aHlXWUZLcXJsQTZ3anRTeEwtZHcteUpBRW1FUGJxckZsQWpEOXJiRFJkcnY4alZoVGF4MVVOQ1Q2aTN3RUNsODRmRlFFUHpSYVBEdUxuVWFKOEFvODZQNU84dmthWFl1eGFadWNzNWhRcnNTMllQRkl5NDB6c0huWlZmUzRSLU9SS1lsS0c0cTliTVc?oc=5",
-      "source": "Google News - Free Fire",
-      "game": "",
-      "published": "Thu, 31 Dec 2026 07:17:34 GMT"
-    },
-    {
-      "title": "Kumpulan Kode Redeem FF Terbaru Akhir Tahun, 31 Desember 2026, Dapatkan Berbagai Hadiahnya - Tribunnews.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNanZXYkZRd3ZsaFN4N0IyQnBibHp6T2JXWTFVZVl5QmhpQ0pJbmhleUkxNkhqRXlSMjVrVUMyWnZLZi1NcXJxbHJBR1RKWkJIdzc3TVNEZEhHdFNZWFk2TFZoeWpTQVdiTDgzWjNqcmtoSlNoU3JVdERLdlBnYXROU3hsS1RELXhjNWpyQWZRSDhhV0lFaHNMNlg0M2UtMGtHYlE0Y2tleU1SNHYzb1F3ZjhtWXpMNXF1TEU2dm9iMENjR212T0RlZThn?oc=5\" target=\"_blank\">Kumpulan Kode Redeem FF Terbaru Akhir Tahun, 31 Desember 2026, Dapatkan Berbagai Hadiahnya</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tribunnews.com</font>",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanZXYkZRd3ZsaFN4N0IyQnBibHp6T2JXWTFVZVl5QmhpQ0pJbmhleUkxNkhqRXlSMjVrVUMyWnZLZi1NcXJxbHJBR1RKWkJIdzc3TVNEZEhHdFNZWFk2TFZoeWpTQVdiTDgzWjNqcmtoSlNoU3JVdERLdlBnYXROU3hsS1RELXhjNWpyQWZRSDhhV0lFaHNMNlg0M2UtMGtHYlE0Y2tleU1SNHYzb1F3ZjhtWXpMNXF1TEU2dm9iMENjR212T0RlZThn?oc=5",
-      "source": "Google News - Free Fire",
-      "game": "",
-      "published": "Thu, 31 Dec 2026 00:35:42 GMT"
+      "published": "Thu, 10 Dec 2026 08:21:52 GMT"
     },
     {
       "title": "Kode Redeem FF Terbaru 31 Desember 2026, Klaim Skin, Senjata, dan Hadiah Gratis Free Fire - digtara.com",
@@ -353,13 +416,40 @@
       "published": "Thu, 31 Dec 2026 01:30:00 GMT"
     },
     {
-      "title": "Free Fire Rayakan Ulang Tahun ke-10, Bagikan Evo Gun Gratis hingga Rilis Anime Daybreak - Tek.ID",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNalhSWW91RXk2dDJnODI4c2RyejZ2Y25FdU53U1FBRjR4TnZnd2VkeGtFd1ZGS1VsbEQ2ZVp1Mk0yX1llcXY0eFhVYXBaQS0yUHhQaGJrcWRmM3hnTTJkakFXcUsxSU9qcTcyanp6VUp6ZG4xTjRfcXRLLTFRbWxOVzN6cGZpS1BrUU5QaEl2S0RGT0Z0Y0pXckRvbw?oc=5\" target=\"_blank\">Free Fire Rayakan Ulang Tahun ke-10, Bagikan Evo Gun Gratis hingga Rilis Anime Daybreak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tek.ID</font>",
+      "title": "Free Fire Siapkan Perayaan Ulang Tahun ke-10 pada 2027 - Peradaban.id",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uOVhTLXRPQlRHLVR3UTJrd1hqMVlfQzRKOVp2ZURJVU5oY3A5elN0dVdhQU5faW9wdEhZZzBOaEs5YTh1ZmZCR3kzMG84ZlpqMTFuSlZXRWsyeW1JLTVIWG9NVGU?oc=5\" target=\"_blank\">Free Fire Siapkan Perayaan Ulang Tahun ke-10 pada 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Peradaban.id</font>",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNalhSWW91RXk2dDJnODI4c2RyejZ2Y25FdU53U1FBRjR4TnZnd2VkeGtFd1ZGS1VsbEQ2ZVp1Mk0yX1llcXY0eFhVYXBaQS0yUHhQaGJrcWRmM3hnTTJkakFXcUsxSU9qcTcyanp6VUp6ZG4xTjRfcXRLLTFRbWxOVzN6cGZpS1BrUU5QaEl2S0RGT0Z0Y0pXckRvbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uOVhTLXRPQlRHLVR3UTJrd1hqMVlfQzRKOVp2ZURJVU5oY3A5elN0dVdhQU5faW9wdEhZZzBOaEs5YTh1ZmZCR3kzMG84ZlpqMTFuSlZXRWsyeW1JLTVIWG9NVGU?oc=5",
       "source": "Google News - Free Fire",
       "game": "",
-      "published": "Mon, 28 Dec 2026 07:00:00 GMT"
+      "published": "Wed, 30 Dec 2026 09:21:59 GMT"
+    },
+    {
+      "title": "Free Fire Siapkan Perayaan Ulang Tahun ke-10 Mulai Januari 2027, Evo Gun Gratis Jadi Hadiah Pembuka - Esports ID",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWVwbHA3YVlOdWJYOEFXY3hJZEY3WFBWOHlwTzBlN0hobEhUbDVHbVNUTjBYSWdfdjFiVlpSWG56RE1adjZILVVsRkhMTjVUSXJWSVlCSDM0cFVWNkplSkd4Wi1QTnE4R0QtdGxUeXJPMUZsWVNnaC16TENhV1dMVC1XMlFncnc5Y2FmanRtTlZmQVVYcmczbGxTem92c2h3TDJkN2lqaUdRRV83NG9rOEhZb3FqQ0pBakJjdXV4Sjl4TkluN25NZXB2bVI?oc=5\" target=\"_blank\">Free Fire Siapkan Perayaan Ulang Tahun ke-10 Mulai Januari 2027, Evo Gun Gratis Jadi Hadiah Pembuka</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Esports ID</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdWVwbHA3YVlOdWJYOEFXY3hJZEY3WFBWOHlwTzBlN0hobEhUbDVHbVNUTjBYSWdfdjFiVlpSWG56RE1adjZILVVsRkhMTjVUSXJWSVlCSDM0cFVWNkplSkd4Wi1QTnE4R0QtdGxUeXJPMUZsWVNnaC16TENhV1dMVC1XMlFncnc5Y2FmanRtTlZmQVVYcmczbGxTem92c2h3TDJkN2lqaUdRRV83NG9rOEhZb3FqQ0pBakJjdXV4Sjl4TkluN25NZXB2bVI?oc=5",
+      "source": "Google News - Free Fire",
+      "game": "",
+      "published": "Mon, 28 Dec 2026 07:24:22 GMT"
+    },
+    {
+      "title": "Free Fire Anniversary 2027 Dimulai! Evo Bizon Gratis, Booyah Pass dan Debut Anime Daybreak - Ligagame Esports",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzBfeG41UDdyUmZqMUJSRUROdWU1Z2w1SlZVN0tYaFNxNkZtRVVqaXFlQkpaSkQwN0wwOUN3MFRRT2ZzeWVsSnRSMUdFMHk5SjJTcGVpclMxTHYxSWczemk4Tmh4ME1SaW1ZeDBabmtsVTVtQW9TVGpQRUpJMHdHdEpIZ1RadFlYSE15SGR0cE1KdUZKeXpfcXNCaWVRNFNwUm1qTjRpbi1ncnUwTjBnVlVpU1N1R0VTQVBvWXRpTdIBxAFBVV95cUxQOW9UMHJkRlEzT3pJbV9FUW9mTlF1SFpiZWRZd2hwQ1d0R1FwWHhNNjMzQVFERVRqaVBDWGthcEJSYzhpMC1YR21Dc256YzVNMXdnT1JtRFNIN1h5ZUNYUTF0RzNHZTh6clJyVFNUbDd1NWh1WUFSNHc2WGN1b0NSN0hDc0c5VDF4SlNBZmJrakc0dThJTUlUd2JYZERscjNIcmlNOFRZWk40bGVpbVA2eXVKcjBoQ04wVjJwQU1oa1lybDIz?oc=5\" target=\"_blank\">Free Fire Anniversary 2027 Dimulai! Evo Bizon Gratis, Booyah Pass dan Debut Anime Daybreak</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ligagame Esports</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzBfeG41UDdyUmZqMUJSRUROdWU1Z2w1SlZVN0tYaFNxNkZtRVVqaXFlQkpaSkQwN0wwOUN3MFRRT2ZzeWVsSnRSMUdFMHk5SjJTcGVpclMxTHYxSWczemk4Tmh4ME1SaW1ZeDBabmtsVTVtQW9TVGpQRUpJMHdHdEpIZ1RadFlYSE15SGR0cE1KdUZKeXpfcXNCaWVRNFNwUm1qTjRpbi1ncnUwTjBnVlVpU1N1R0VTQVBvWXRpTdIBxAFBVV95cUxQOW9UMHJkRlEzT3pJbV9FUW9mTlF1SFpiZWRZd2hwQ1d0R1FwWHhNNjMzQVFERVRqaVBDWGthcEJSYzhpMC1YR21Dc256YzVNMXdnT1JtRFNIN1h5ZUNYUTF0RzNHZTh6clJyVFNUbDd1NWh1WUFSNHc2WGN1b0NSN0hDc0c5VDF4SlNBZmJrakc0dThJTUlUd2JYZERscjNIcmlNOFRZWk40bGVpbVA2eXVKcjBoQ04wVjJwQU1oa1lybDIz?oc=5",
+      "source": "Google News - Free Fire",
+      "game": "",
+      "published": "Mon, 28 Dec 2026 11:14:20 GMT"
+    },
+    {
+      "title": "Rangkaian Pesta Ulang Tahun ke-10 Free Fire Segera Dimulai di Tahun Baru 2027! - UpStation Media",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1VwVnVSTDRyY3VzcktkT0J0VUJkUDlSTWQ3Y2NsUndZVWxtaGF6ZnhlandPYkM1bXRQTWV0dHRFeUtGT0lvYndjYjVLT2M2aEdyQWotaUc0dm53NjlDaDRHNTNvY2VXSWVNYlJsdnQxbEZqdDhvZm81S3hral93RHVJeWJwWVFWYjM1cGVvRmFPcktROEtUNU1sVXlEbUVfWS1VLXRxeWJTNHVOTm5DUFpsaw?oc=5\" target=\"_blank\">Rangkaian Pesta Ulang Tahun ke-10 Free Fire Segera Dimulai di Tahun Baru 2027!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UpStation Media</font>",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1VwVnVSTDRyY3VzcktkT0J0VUJkUDlSTWQ3Y2NsUndZVWxtaGF6ZnhlandPYkM1bXRQTWV0dHRFeUtGT0lvYndjYjVLT2M2aEdyQWotaUc0dm53NjlDaDRHNTNvY2VXSWVNYlJsdnQxbEZqdDhvZm81S3hral93RHVJeWJwWVFWYjM1cGVvRmFPcktROEtUNU1sVXlEbUVfWS1VLXRxeWJTNHVOTm5DUFpsaw?oc=5",
+      "source": "Google News - Free Fire",
+      "game": "",
+      "published": "Mon, 28 Dec 2026 08:24:53 GMT"
     }
   ]
 }
